@@ -207,6 +207,11 @@ Or open `ios/LiveTranslate.xcworkspace` in Xcode and use *Product â†’ Archive â†
 `ios.config.usesNonExemptEncryption` is `false` (HTTPS only), so TestFlight skips the
 export-compliance question.
 
+iOS 27 refuses to launch an app that does not use the UIScene life cycle (crash at launch in
+`_UIApplicationEvaluateRuntimeIssueForNoSceneLifecycleAdoption`). The Expo SDK 57 template still
+uses the app-delegate window, so `plugins/with-scene-lifecycle.js` switches the generated project
+to `ExpoAppSceneDelegate`. Remove the plugin after upgrading to SDK 58, whose template does this.
+
 ## Android releases
 
 `.github/workflows/android-release.yml` builds a release APK on GitHub Actions and attaches it to
