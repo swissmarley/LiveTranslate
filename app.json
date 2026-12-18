@@ -71,8 +71,7 @@
         }
       ],
       "expo-asset",
-      "expo-secure-store",
-      "./plugins/with-scene-lifecycle"
+      "expo-secure-store"
     ],
     "experiments": {
       "typedRoutes": true,

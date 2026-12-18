@@ -191,7 +191,7 @@ export default function ListenScreen() {
                   {speech.partial || source.ui.listening}
                 </Text>
               </View>
-            ) : null
+            ) : undefined
           }
         />
       )}

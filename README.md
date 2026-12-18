@@ -9,7 +9,7 @@ same way.
 - **Translation:** [Supertext](https://www.supertext.com/en/api) AI translation
 - **Speech:** [ElevenLabs](https://elevenlabs.io) — Scribe v2 Realtime (speech → text, live),
   Scribe v2 (fallback), Flash v2.5 / v3 (text → speech)
-- **App:** Expo SDK 57 / React Native 0.86, Expo Router, TypeScript, iOS + Android (+ web)
+- **App:** Expo SDK 58 / React Native 0.88, Expo Router, TypeScript, iOS + Android (+ web)
 
 ## Features
 
@@ -206,11 +206,6 @@ Mac with Xcode signed in to the team in `app.json` (`ios.appleTeamId`):
 Or open `ios/LiveTranslate.xcworkspace` in Xcode and use *Product → Archive → Distribute App*.
 `ios.config.usesNonExemptEncryption` is `false` (HTTPS only), so TestFlight skips the
 export-compliance question.
-
-iOS 27 refuses to launch an app that does not use the UIScene life cycle (crash at launch in
-`_UIApplicationEvaluateRuntimeIssueForNoSceneLifecycleAdoption`). The Expo SDK 57 template still
-uses the app-delegate window, so `plugins/with-scene-lifecycle.js` switches the generated project
-to `ExpoAppSceneDelegate`. Remove the plugin after upgrading to SDK 58, whose template does this.
 
 ## Android releases
 
